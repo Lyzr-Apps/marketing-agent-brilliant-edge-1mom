@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Content Brief",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Marketing Manager Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699adeca6d8e07bd9c6d1072"
+    },
+    {
+      "id": "seo_agent",
+      "type": "Agent",
+      "label": "SEO Analysis Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699adeab7f215a49083b6e15"
+    },
+    {
+      "id": "writer_agent",
+      "type": "Agent",
+      "label": "Content Writer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699adeabc547e8d5117b5536"
+    },
+    {
+      "id": "graphics_agent",
+      "type": "Agent",
+      "label": "Graphics Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699adecb81cd1b955343e57e"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Final Content & Graphics",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "seo_agent" },
+    { "source": "manager_agent", "target": "writer_agent" },
+    { "source": "manager_agent", "target": "output_node" },
+    { "source": "input_node", "target": "graphics_agent" },
+    { "source": "graphics_agent", "target": "output_node" }
+  ]
+}

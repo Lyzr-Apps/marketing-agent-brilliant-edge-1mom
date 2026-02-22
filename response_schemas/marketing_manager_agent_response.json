@@ -1,0 +1,102 @@
+{
+  "agent_name": "Marketing Manager Agent",
+  "agent_id": "699adeca6d8e07bd9c6d1072",
+  "description": "Coordinates content production by routing briefs to SEO and writing sub-agents, aggregates final SEO-optimized content with brand voice consistency",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "content_type": "string",
+      "title": "string",
+      "content": "string",
+      "meta_description": "string",
+      "seo_score": "number",
+      "readability_score": "number",
+      "keyword_analysis": {
+        "primary_keywords": [
+          {
+            "keyword": "string",
+            "volume": "number"
+          }
+        ],
+        "secondary_keywords": [
+          {
+            "keyword": "string",
+            "volume": "number"
+          }
+        ],
+        "keyword_density": {
+          "primary_density": "string",
+          "secondary_density": "string"
+        }
+      },
+      "heading_structure": {
+        "h1": "string",
+        "sections": [
+          {
+            "heading": "string",
+            "content": "string"
+          }
+        ]
+      },
+      "recommendations": [
+        "string"
+      ],
+      "word_count": "number",
+      "brand_voice_check": "string",
+      "quality_assessment": "string",
+      "cta": "string",
+      "hashtags": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "content_type": "sample string",
+      "title": "sample string",
+      "content": "sample string",
+      "meta_description": "sample string",
+      "seo_score": 0,
+      "readability_score": 0,
+      "keyword_analysis": {
+        "primary_keywords": [
+          {
+            "keyword": "sample string",
+            "volume": 0
+          }
+        ],
+        "secondary_keywords": [
+          {
+            "keyword": "sample string",
+            "volume": 0
+          }
+        ],
+        "keyword_density": {
+          "primary_density": "sample string",
+          "secondary_density": "sample string"
+        }
+      },
+      "heading_structure": {
+        "h1": "sample string",
+        "sections": [
+          {
+            "heading": "sample string",
+            "content": "sample string"
+          }
+        ]
+      },
+      "recommendations": [
+        "sample string"
+      ],
+      "word_count": 0,
+      "brand_voice_check": "sample string",
+      "quality_assessment": "sample string",
+      "cta": "sample string",
+      "hashtags": [
+        "sample string"
+      ]
+    }
+  }
+}
